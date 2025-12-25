@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Молоко",
+    "category": "Молочные продукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Масло сливочное",
+    "category": "Молочные продукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 14
+  },
+  {
+    "name": "Мороженое",
+    "category": "Молочные продукты",
+    "storage": "Морозильник",
+    "shelf_life_days": 21
+  },
+  {
+    "name": "Натуральный сыр",
+    "category": "Молочные продукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 30
+  },
+  {
+    "name": "Сливочный сыр",
+    "category": "Молочные продукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 14
+  },
+  {
+    "name": "Йогурт",
+    "category": "Молочные продукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 30
+  },
+  {
+    "name": "Свежее жареное мясо, стейки, котлеты, отбивные",
+    "category": "Мясо",
+    "storage": "Холодильник",
+    "shelf_life_days": 4
+  },
+  {
+    "name": "Свежий фарш, мясо для тушения",
+    "category": "Мясо",
+    "storage": "Холодильник",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Бекон",
+    "category": "Мясо",
+    "storage": "Холодильник",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Сосиски, сырая свинина, говядина, индюшатина, колбаса",
+    "category": "Мясо",
+    "storage": "Холодильник",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Свежая птица",
+    "category": "Птица",
+    "storage": "Холодильник",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Салаты с мясом птицы",
+    "category": "Птица",
+    "storage": "Холодильник",
+    "shelf_life_days": 1
+  },
+  {
+    "name": "Свежие яйца",
+    "category": "Яйца",
+    "storage": "Холодильник",
+    "shelf_life_days": 28
+  },
+  {
+    "name": "Свежая рыба",
+    "category": "Рыба",
+    "storage": "Холодильник",
+    "shelf_life_days": 2
+  },
+  {
+    "name": "Блюда из рыбы",
+    "category": "Рыба",
+    "storage": "Холодильник",
+    "shelf_life_days": 4
+  },
+  {
+    "name": "Салаты с рыбой",
+    "category": "Рыба",
+    "storage": "Холодильник",
+    "shelf_life_days": 1
+  },
+  {
+    "name": "Вяленая и маринованная рыба",
+    "category": "Рыба",
+    "storage": "Холодильник",
+    "shelf_life_days": 28
+  },
+  {
+    "name": "Яблоки",
+    "category": "Фрукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 30
+  },
+  {
+    "name": "Персики",
+    "category": "Фрукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 21
+  },
+  {
+    "name": "Ананасы",
+    "category": "Фрукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Другие свежие фрукты",
+    "category": "Фрукты",
+    "storage": "Холодильник",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Спаржа",
+    "category": "Овощи",
+    "storage": "Холодильник",
+    "shelf_life_days": 3
+  },
+  {
+    "name": "Брокколи, брюссельская капуста, зеленый горошек, грибы",
+    "category": "Овощи",
+    "storage": "Холодильник",
+    "shelf_life_days": 5
+  },
+  {
+    "name": "Капуста, цветная капуста, сельдерей, огурцы, салат-латук",
+    "category": "Овощи",
+    "storage": "Холодильник",
+    "shelf_life_days": 7
+  },
+  {
+    "name": "Морковь, свекла, редис",
+    "category": "Овощи",
+    "storage": "Холодильник",
+    "shelf_life_days": 14
+  }
+]

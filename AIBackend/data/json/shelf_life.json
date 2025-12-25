@@ -1,0 +1,22 @@
+[
+  {"product": "молоко",           "category": "dairy",       "shelf_life_days": 7},
+  {"product": "сливки",           "category": "dairy",       "shelf_life_days": 5},
+  {"product": "творог",           "category": "dairy",       "shelf_life_days": 5},
+  {"product": "йогурт",           "category": "dairy",       "shelf_life_days": 10},
+  {"product": "твердый сыр",      "category": "cheese",      "shelf_life_days": 60},
+  {"product": "мягкий сыр",       "category": "cheese",      "shelf_life_days": 14},
+  {"product": "масло сливочное",  "category": "dairy",       "shelf_life_days": 30},
+  {"product": "говядина",         "category": "meat",        "shelf_life_days": 5},
+  {"product": "свинина",          "category": "meat",        "shelf_life_days": 3},
+  {"product": "курица",           "category": "meat",        "shelf_life_days": 3},
+  {"product": "фарш",             "category": "meat",        "shelf_life_days": 2},
+  {"product": "рыба",             "category": "fish",        "shelf_life_days": 2},
+  {"product": "морепродукты",     "category": "fish",        "shelf_life_days": 1},
+  {"product": "хлеб",             "category": "bakery",      "shelf_life_days": 3},
+  {"product": "булочки",          "category": "bakery",      "shelf_life_days": 2},
+  {"product": "овощи",            "category": "produce",     "shelf_life_days": 5},
+  {"product": "фрукты",           "category": "produce",     "shelf_life_days": 7},
+  {"product": "консервы",         "category": "canned",      "shelf_life_days": 365},
+  {"product": "крупы",            "category": "dry",         "shelf_life_days": 365},
+  {"product": "макароны",         "category": "dry",         "shelf_life_days": 365}
+]
